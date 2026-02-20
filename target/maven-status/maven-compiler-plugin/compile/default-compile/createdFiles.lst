@@ -1,0 +1,6 @@
+com\mycompany\fastfood\FastFood.class
+com\mycompany\fastfood\hamburguesa\builder\HamburguesaBuilder.class
+com\mycompany\fastfood\hamburguesa\builder\HamburguesaEspecialBuilder.class
+com\mycompany\fastfood\hamburguesa\Hamburguesa.class
+com\mycompany\fastfood\hamburguesa\builder\HamburguesaClasicaBuilder.class
+com\mycompany\fastfood\director\Director.class
